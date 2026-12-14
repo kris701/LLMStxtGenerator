@@ -10,7 +10,7 @@ namespace LLMStxtGenerator.Services
 	public class TSQLGeneratorService : BaseGeneratorService<TSQLGeneratorConfig>
 	{
 		private static readonly Regex _declarationRegex = new Regex("CREATE\\s+(TABLE|PROCEDURE|FUNCTION|VIEW|TYPE|INDEX|SCHEMA|TRIGGER).*", RegexOptions.Compiled);
-		private static readonly Regex _summaryRegex = new Regex("^(^\\s*--.*)+?CREATE", RegexOptions.Multiline | RegexOptions.Singleline | RegexOptions.Compiled);
+		private static readonly Regex _summaryRegex = new Regex("--(.+?)(?=^CREATE)", RegexOptions.Multiline | RegexOptions.Singleline | RegexOptions.Compiled);
 
 		public override async Task<string> Generate(TSQLGeneratorConfig config)
 		{
