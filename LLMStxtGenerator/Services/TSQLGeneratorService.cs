@@ -63,8 +63,8 @@ namespace LLMStxtGenerator.Services
 				}
 			}
 
-			value = value.Replace("\r", "");
-			value = value.Replace("\n", "");
+			value = value.Replace("\rGO", "");
+			value = value.Replace("\nGO", "");
 			value = value.Replace("\t", "");
 			value = value.Replace("(", "");
 			value = value.Trim();
@@ -91,8 +91,8 @@ namespace LLMStxtGenerator.Services
 			}
 
 			value = value.Replace("--", "");
-			value = value.Replace("\r", "");
-			value = value.Replace("\n", "");
+			value = value.Replace("\rGO", "");
+			value = value.Replace("\nGO", "");
 			value = value.Replace("\t", "");
 			value = value.Trim();
 
